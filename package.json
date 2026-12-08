@@ -1,6 +1,6 @@
 {
   "name": "@tars/logs",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "description": "TARS 框架规范的日志组件，包含滚动（大小、时间）与染色日志",
   "main": "index.js",
   "types": "tars-logs.d.ts",
@@ -19,9 +19,9 @@
     "tars"
   ],
   "dependencies": {
-    "@tars/winston-tars" : "latest",
-    "@tars/utils" : "latest",
-    "@tars/dyeing" : "latest",
+    "@tars/winston-tars" : "^2.1.4",
+    "@tars/utils" : "^2.1.0",
+    "@tars/dyeing" : "^2.0.1",
     "winston" : "2.4.1",
     "callsite" : "1.x.x",
     "cycle": "1.0.x"
